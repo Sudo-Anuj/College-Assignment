@@ -1,0 +1,15 @@
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/bin/Debug/net10.0/LMS.Persistance.deps.json
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/bin/Debug/net10.0/LMS.Persistance.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/bin/Debug/net10.0/LMS.Persistance.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/bin/Debug/net10.0/LMS.Abstraction.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/bin/Debug/net10.0/LMS.Abstraction.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.csproj.AssemblyReference.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.AssemblyInfoInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.AssemblyInfo.cs
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.csproj.CoreCompileInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Pers.69E0B379.Up2Date
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/refint/LMS.Persistance.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/LMS.Persistance.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Persistance/obj/Debug/net10.0/ref/LMS.Persistance.dll

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Wallet.Persistence</id>
+    <version>1.0.0</version>
+    <authors>Wallet.Persistence</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="04c5bbc30e3b8fc9e72b749b7aeced7506acd2bc" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Wallet.Abstraction" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="MongoDB.Bson" version="3.6.0" exclude="Build,Analyzers" />
+        <dependency id="MongoDB.Driver" version="3.6.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Release/net8.0/Wallet.Persistence.dll" target="lib/net8.0/Wallet.Persistence.dll" />
+  </files>
+</package>

@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lms-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: lms-api
+  template:
+    metadata:
+      labels:
+        app: lms-api
+    spec:
+      containers:
+        - name: lms-api
+          image: lms-api
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
+          env:
+            - name: MONGODB_CONNECTION_STRING
+              value: mongodb://host.minikube.internal:27017
+            - name: DATABASE_NAME
+              value: LoanManagementService
+            - name: JWT_SECRET
+              value: ygjhvbnafsdcgyujhbvrfauygjhrf1234567890
+            - name: Wallet_Client_Base_URL
+              value: http://192.168.49.2:30007
+            - name: Onboarding_Client_Base_URL
+              value: http://192.168.49.2:30008

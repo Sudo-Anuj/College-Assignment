@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Api/LoanOnboarding.Api.csproj": {}
+  },
+  "projects": {
+    "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj": {
+      "version": "1.0.7",
+      "restore": {
+        "projectUniqueName": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj",
+        "projectName": "LoanOnboarding.Abstraction",
+        "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj",
+        "packagesPath": "/home/snehakashyap/.nuget/packages/",
+        "outputPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/snehakashyap/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/home/snehakashyap/local-nuget": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MongoDB.Bson": {
+              "target": "Package",
+              "version": "[3.6.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Api/LoanOnboarding.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Api/LoanOnboarding.Api.csproj",
+        "projectName": "LoanOnboarding.Api",
+        "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Api/LoanOnboarding.Api.csproj",
+        "packagesPath": "/home/snehakashyap/.nuget/packages/",
+        "outputPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/snehakashyap/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/home/snehakashyap/local-nuget": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/LoanOnboarding.Persistence.csproj": {
+                "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/LoanOnboarding.Persistence.csproj"
+              },
+              "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/LoanOnboarding.Service.csproj": {
+                "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/LoanOnboarding.Service.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.24, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.16.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/LoanOnboarding.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/LoanOnboarding.Persistence.csproj",
+        "projectName": "LoanOnboarding.Persistence",
+        "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/LoanOnboarding.Persistence.csproj",
+        "packagesPath": "/home/snehakashyap/.nuget/packages/",
+        "outputPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/snehakashyap/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/home/snehakashyap/local-nuget": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj": {
+                "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EXtensions.Configuration": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.6.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/LoanOnboarding.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/LoanOnboarding.Service.csproj",
+        "projectName": "LoanOnboarding.Service",
+        "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/LoanOnboarding.Service.csproj",
+        "packagesPath": "/home/snehakashyap/.nuget/packages/",
+        "outputPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/snehakashyap/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/home/snehakashyap/local-nuget": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj": {
+                "projectPath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "SendGrid": {
+              "target": "Package",
+              "version": "[9.29.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

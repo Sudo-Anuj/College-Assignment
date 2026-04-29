@@ -1,0 +1,29 @@
+
+root = true
+
+[*.cs]
+
+# indentation
+indent_style = space
+indent_size = 4
+
+# new line
+end_of_line = lf
+insert_final_newline = true
+
+# using statements
+dotnet_sort_system_directives_first = true
+
+# var usage
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+
+# expression body
+csharp_style_expression_bodied_methods = true:suggestion
+
+# unused variables
+dotnet_diagnostic.CS0168.severity = warning
+dotnet_diagnostic.CS0219.severity = warning
+
+# formatting
+dotnet_style_require_accessibility_modifiers = always:suggestion

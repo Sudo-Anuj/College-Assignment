@@ -1,0 +1,12 @@
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/bin/Debug/net8.0/Wallet.Abstraction.deps.json
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/bin/Debug/net8.0/Wallet.Abstraction.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/bin/Debug/net8.0/Wallet.Abstraction.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.csproj.AssemblyReference.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.AssemblyInfoInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.AssemblyInfo.cs
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.csproj.CoreCompileInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/refint/Wallet.Abstraction.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/Wallet.Abstraction.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Abstraction/obj/Debug/net8.0/ref/Wallet.Abstraction.dll

@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C3E55C0B-B325-4828-A75D-54B3D51F4D93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanOnboarding.Abstraction", "src\LoanOnboarding.Abstraction\LoanOnboarding.Abstraction.csproj", "{DCDC013F-96F2-45AD-9F1F-D035410550DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanOnboarding.Service", "src\LoanOnboarding.Service\LoanOnboarding.Service.csproj", "{8771B98E-2186-4AA1-8ED4-EEA84F20339B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanOnboarding.Persistence", "src\LoanOnboarding.Persistence\LoanOnboarding.Persistence.csproj", "{1901BD47-40F4-484F-9ABC-1A5893E09656}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanOnboarding.Api", "src\LoanOnboarding.Api\LoanOnboarding.Api.csproj", "{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanOnboarding.Client", "src\LoanOnboarding.Client\LoanOnboarding.Client.csproj", "{70BD6BD0-EB3A-4563-8154-3E65543F1B36}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCDC013F-96F2-45AD-9F1F-D035410550DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCDC013F-96F2-45AD-9F1F-D035410550DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCDC013F-96F2-45AD-9F1F-D035410550DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCDC013F-96F2-45AD-9F1F-D035410550DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8771B98E-2186-4AA1-8ED4-EEA84F20339B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8771B98E-2186-4AA1-8ED4-EEA84F20339B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8771B98E-2186-4AA1-8ED4-EEA84F20339B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8771B98E-2186-4AA1-8ED4-EEA84F20339B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1901BD47-40F4-484F-9ABC-1A5893E09656}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1901BD47-40F4-484F-9ABC-1A5893E09656}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1901BD47-40F4-484F-9ABC-1A5893E09656}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1901BD47-40F4-484F-9ABC-1A5893E09656}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70BD6BD0-EB3A-4563-8154-3E65543F1B36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70BD6BD0-EB3A-4563-8154-3E65543F1B36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70BD6BD0-EB3A-4563-8154-3E65543F1B36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70BD6BD0-EB3A-4563-8154-3E65543F1B36}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCDC013F-96F2-45AD-9F1F-D035410550DB} = {C3E55C0B-B325-4828-A75D-54B3D51F4D93}
+		{8771B98E-2186-4AA1-8ED4-EEA84F20339B} = {C3E55C0B-B325-4828-A75D-54B3D51F4D93}
+		{1901BD47-40F4-484F-9ABC-1A5893E09656} = {C3E55C0B-B325-4828-A75D-54B3D51F4D93}
+		{10832FCE-34AB-4B16-BC6B-6D03F1F90FFF} = {C3E55C0B-B325-4828-A75D-54B3D51F4D93}
+		{70BD6BD0-EB3A-4563-8154-3E65543F1B36} = {C3E55C0B-B325-4828-A75D-54B3D51F4D93}
+	EndGlobalSection
+EndGlobal

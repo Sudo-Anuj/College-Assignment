@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageOutputPath>nupkgs</PackageOutputPath>
+    <PackageId>LoanOnboarding.Client</PackageId>
+    <Version>1.0.7</Version>
+    <Authors>Sneha Kashyap</Authors>
+    <Company>Lendfoundry</Company>
+    <Description>Client library for Loan Onboarding KYC API</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+  
+    <PackageReference Include="LoanOnboarding.Abstraction" Version="1.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LoanOnboarding.Abstraction\LoanOnboarding.Abstraction.csproj" />
+  </ItemGroup>
+
+</Project>

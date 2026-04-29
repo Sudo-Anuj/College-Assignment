@@ -1,0 +1,36 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launch (web)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/src/LoanOnboarding.Api/bin/Debug/net8.0/LoanOnboarding.Api.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/LoanOnboarding.Api",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "requireExactSource": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ConnectionString": "mongodb://localhost:27017",
+                "DatabaseName": "LoanOnboardingDb",
+                "UsersCollection": "Users",
+                "LoansCollection": "Loans",
+                "JWT_SECRET": "ygjhvbnafsdcgyujhbvrfauygjhrf1234567890",
+                "JWT_ISSUER": "App",
+                "JWT_AUDIENCE": "User",
+                "JWT_EXPIRY_MINUTES": "60"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/Views"
+            }
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/bin/Debug/net10.0/LMS.Client.deps.json
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/bin/Debug/net10.0/LMS.Client.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/bin/Debug/net10.0/LMS.Client.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/bin/Debug/net10.0/LMS.Abstraction.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/bin/Debug/net10.0/LMS.Abstraction.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.csproj.AssemblyReference.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.GeneratedMSBuildEditorConfig.editorconfig
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.AssemblyInfoInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.AssemblyInfo.cs
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.csproj.CoreCompileInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.csproj.Up2Date
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/refint/LMS.Client.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/LMS.Client.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Client/obj/Debug/net10.0/ref/LMS.Client.dll

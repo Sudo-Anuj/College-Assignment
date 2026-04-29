@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>LoanOnboarding.Persistence</id>
+    <version>1.0.0</version>
+    <authors>LoanOnboarding.Persistence</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="LoanOnboarding.Abstraction" version="1.0.7" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EXtensions.Configuration" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="MongoDB.Driver" version="3.6.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Persistence.dll" target="lib/net8.0/LoanOnboarding.Persistence.dll" />
+  </files>
+</package>

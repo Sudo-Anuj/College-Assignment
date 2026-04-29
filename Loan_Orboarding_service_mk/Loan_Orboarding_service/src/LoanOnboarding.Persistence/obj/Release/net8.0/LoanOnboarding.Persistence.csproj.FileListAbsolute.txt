@@ -1,0 +1,15 @@
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Persistence.deps.json
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Persistence.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Persistence.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/bin/Release/net8.0/LoanOnboarding.Abstraction.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.csproj.AssemblyReference.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.AssemblyInfoInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.AssemblyInfo.cs
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.csproj.CoreCompileInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnbo.FDE9F93A.Up2Date
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/refint/LoanOnboarding.Persistence.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/LoanOnboarding.Persistence.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Persistence/obj/Release/net8.0/ref/LoanOnboarding.Persistence.dll

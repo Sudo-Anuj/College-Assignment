@@ -1,0 +1,15 @@
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Release/net8.0/Wallet.Client.deps.json
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Release/net8.0/Wallet.Client.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Release/net8.0/Wallet.Client.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Release/net8.0/Wallet.Abstraction.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Release/net8.0/Wallet.Abstraction.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.csproj.AssemblyReference.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.GeneratedMSBuildEditorConfig.editorconfig
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.AssemblyInfoInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.AssemblyInfo.cs
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.csproj.CoreCompileInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.csproj.CopyComplete
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/refint/Wallet.Client.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/Wallet.Client.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/obj/Release/net8.0/ref/Wallet.Client.dll

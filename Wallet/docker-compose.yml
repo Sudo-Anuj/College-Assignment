@@ -1,0 +1,22 @@
+services:
+  walletapi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wallet-api
+    ports:
+      - "5001:8080"
+    # networks:
+    #   - microservice-network
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - MongoDBConnectionString=mongodb://host.docker.internal:27017
+      - MongoDBDatabaseName=WalletDB
+    extra_hosts:
+      - host.docker.internal:host-gateway
+# networks:
+#    microservice-network:
+#      external : true
+  
+
+    

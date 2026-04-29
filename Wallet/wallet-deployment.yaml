@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: wallet-api-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: wallet-api
+  template:
+    metadata:
+      labels:
+        app: wallet-api
+    spec:
+      hostAliases:
+      - ip: "192.168.49.1"
+        hostnames:
+         - "host.docker.internal"
+      containers:
+      - name: wallet-api-container
+        image: wallet-api-k8s
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8080
+        env:
+        - name: MongoDBConnectionString
+          value: mongodb://host.docker.internal:27017
+        - name: MongoDBDatabaseName
+          value: WalletDB

@@ -1,0 +1,11 @@
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/bin/Debug/net10.0/LMS.Abstraction.deps.json
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/bin/Debug/net10.0/LMS.Abstraction.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/bin/Debug/net10.0/LMS.Abstraction.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.AssemblyInfoInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.AssemblyInfo.cs
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.csproj.CoreCompileInputs.cache
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/refint/LMS.Abstraction.dll
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/LMS.Abstraction.pdb
+/home/anujdave/Documents/LoanManagementService/src/LMS.Abstraction/obj/Debug/net10.0/ref/LMS.Abstraction.dll

@@ -1,0 +1,15 @@
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/Release/net8.0/LoanOnboarding.Client.deps.json
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/Release/net8.0/LoanOnboarding.Client.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/Release/net8.0/LoanOnboarding.Client.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/Release/net8.0/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/Release/net8.0/LoanOnboarding.Abstraction.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.csproj.AssemblyReference.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.GeneratedMSBuildEditorConfig.editorconfig
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.AssemblyInfoInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.AssemblyInfo.cs
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.csproj.CoreCompileInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnbo.290CC62B.Up2Date
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/refint/LoanOnboarding.Client.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/LoanOnboarding.Client.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/obj/Release/net8.0/ref/LoanOnboarding.Client.dll

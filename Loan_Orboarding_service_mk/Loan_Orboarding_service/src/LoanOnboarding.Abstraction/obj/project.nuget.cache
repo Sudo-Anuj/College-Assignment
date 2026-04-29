@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "zL5CZpx5yko=",
+  "success": true,
+  "projectFilePath": "/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/LoanOnboarding.Abstraction.csproj",
+  "expectedPackageFiles": [
+    "/home/snehakashyap/.nuget/packages/mongodb.bson/3.6.0/mongodb.bson.3.6.0.nupkg.sha512",
+    "/home/snehakashyap/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/home/snehakashyap/.nuget/packages/system.runtime.compilerservices.unsafe/5.0.0/system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,21 @@
+services:
+  lms-api:
+    build:
+      context: .
+      dockerfile: DockerFile  #his is not required as jenkins create image
+    ports:
+      - "5000:8080"
+    networks:
+      - microservice-network
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - MONGODB_CONNECTION_STRING=mongodb://host.docker.internal:27017
+      - DATABASE_NAME=LoanManagementService
+      - JWT_SECRET=ygjhvbnafsdcgyujhbvrfauygjhrf1234567890
+      - Wallet_Client_Base_URL=http://wallet-api:8080
+      - Onboarding_Client_Base_URL=http://loan-onboarding-api:8080
+networks:
+  microservice-network:
+    external: true

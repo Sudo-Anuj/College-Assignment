@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>LoanOnboarding.Client</id>
+    <version>1.0.0</version>
+    <authors>Sneha Kashyap</authors>
+    <description>Client library for Loan Onboarding KYC API</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="LoanOnboarding.Abstraction" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Http" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Console" version="10.0.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options" version="10.0.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Client/bin/release/net8.0/LoanOnboarding.Client.dll" target="lib/net8.0/LoanOnboarding.Client.dll" />
+  </files>
+</package>

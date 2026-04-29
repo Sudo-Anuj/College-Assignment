@@ -1,0 +1,36 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launch (web)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/src/Wallet.API/bin/Debug/net8.0/Wallet.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "MongoDBConnectionString": "mongodb://localhost:27017",
+                "MongoDBDatabaseName": "WalletDb",
+                "Jwt__Key": "ygjhvbnafsdcgyujhbvrfauygjhrf1234567890",
+                "Jwt__Issuer": "WalletAPI",
+                "Jwt__Audience": "WalletUser",
+                "Plaid__ClientId": "69a5b69234ae89000de44145",
+                "Plaid__Secret": "24598cfdb9c7249a8793564484c884",
+                "Plaid__Environment": "sandbox"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/Views"
+            }
+        }
+    ]
+}

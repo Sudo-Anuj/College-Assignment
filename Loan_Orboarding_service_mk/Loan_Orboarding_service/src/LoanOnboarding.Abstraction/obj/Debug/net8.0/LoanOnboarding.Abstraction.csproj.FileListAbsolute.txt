@@ -1,0 +1,12 @@
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/bin/Debug/net8.0/LoanOnboarding.Abstraction.deps.json
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/bin/Debug/net8.0/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/bin/Debug/net8.0/LoanOnboarding.Abstraction.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.csproj.AssemblyReference.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.AssemblyInfoInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.AssemblyInfo.cs
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.csproj.CoreCompileInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/refint/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/LoanOnboarding.Abstraction.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Abstraction/obj/Debug/net8.0/ref/LoanOnboarding.Abstraction.dll

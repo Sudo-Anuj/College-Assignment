@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: loan-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: loan-api
+  template:
+    metadata:
+      labels:
+        app: loan-api
+    spec:
+      containers:
+      - name: loan-api
+        image: loan_orboarding_service-loan-onboarding-api:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8080
+
+        env:
+        - name: ASPNETCORE_ENVIRONMENT
+          value: "Development"
+
+        - name: ConnectionString
+          value: "mongodb://host.minikube.internal:27017"
+
+        - name: DatabaseName
+          value: "LoanOnboardingDb"
+
+        - name: UsersCollection
+          value: "Users"
+        - name: VerifyCollection
+          value: "Verify"
+        - name: FinalStatusCollection
+          value: "FinalStatus"
+        - name: KycCollection
+          value: "Kyc"
+
+        - name: JWT_SECRET
+          value: "ygjhvbnafsdcgyujhbvrfauygjhrf1234567890"
+        - name: JWT_ISSUER
+          value: "App"
+        - name: JWT_AUDIENCE
+          value: "User"
+        - name: JWT_EXPIRY_MINUTES
+          value: "60"

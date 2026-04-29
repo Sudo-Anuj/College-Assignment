@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>LoanOnboarding.Service</id>
+    <version>1.0.0</version>
+    <authors>LoanOnboarding.Service</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="LoanOnboarding.Abstraction" version="1.0.7" exclude="Build,Analyzers" />
+        <dependency id="SendGrid" version="9.29.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Service.dll" target="lib/net8.0/LoanOnboarding.Service.dll" />
+  </files>
+</package>

@@ -1,0 +1,24 @@
+services:
+  loan-onboarding-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: loan-onboarding-api
+    ports:
+      - "5135:8080"
+    networks:
+      - microservice-network
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+
+      ConnectionString: mongodb://host.docker.internal:27017
+      JWT_SECRET: ygjhvbnafsdcgyujhbvrfauygjhrf1234567890
+      DatabaseName: LoanOnboardingDb
+      UsersCollection: Users
+      LoansCollection: Loans    
+networks:
+ microservice-network:
+ external: true  

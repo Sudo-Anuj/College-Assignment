@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+<PropertyGroup>
+  <TargetFramework>net8.0</TargetFramework>
+  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  <PackageId>LoanOnboarding.Abstraction</PackageId>
+  <Version>1.0.7</Version>
+  <Authors>Sneha Kashyap</Authors>
+  <Description>Shared request/response models and interfaces</Description>
+</PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Bson" Version="3.6.0" />
+  </ItemGroup>
+
+</Project>

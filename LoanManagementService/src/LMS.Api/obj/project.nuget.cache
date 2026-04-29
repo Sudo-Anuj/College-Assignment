@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "dgSpecHash": "Oqqs207AbZU=",
+  "success": true,
+  "projectFilePath": "/home/anujdave/Documents/LoanManagementService/src/LMS.Api/LMS.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/anujdave/.nuget/packages/dnsclient/1.6.1/dnsclient.1.6.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/loanonboarding.abstraction/1.0.7/loanonboarding.abstraction.1.0.7.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/loanonboarding.client/1.0.7/loanonboarding.client.1.0.7.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.aspnetcore.authentication.jwtbearer/10.0.3/microsoft.aspnetcore.authentication.jwtbearer.10.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.aspnetcore.authorization/10.0.3/microsoft.aspnetcore.authorization.10.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.aspnetcore.openapi/10.0.3/microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.extensions.logging/10.0.3/microsoft.extensions.logging.10.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.abstractions/8.0.1/microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.0.1/microsoft.identitymodel.jsonwebtokens.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.logging/8.0.1/microsoft.identitymodel.logging.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.protocols/8.0.1/microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.protocols.openidconnect/8.0.1/microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.identitymodel.tokens/8.0.1/microsoft.identitymodel.tokens.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/mongodb.bson/3.6.0/mongodb.bson.3.6.0.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/mongodb.driver/3.6.0/mongodb.driver.3.6.0.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/sharpcompress/0.30.1/sharpcompress.0.30.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/snappier/1.0.0/snappier.1.0.0.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/system.identitymodel.tokens.jwt/8.0.1/system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/wallet.abstraction/1.0.3/wallet.abstraction.1.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/wallet.client/1.0.3/wallet.client.1.0.3.nupkg.sha512",
+    "/home/anujdave/.nuget/packages/zstdsharp.port/0.7.3/zstdsharp.port.0.7.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.Authorization will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "/home/anujdave/Documents/LoanManagementService/src/LMS.Api/LMS.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/anujdave/Documents/LoanManagementService/src/LMS.Api/LMS.Api.csproj",
+      "libraryId": "Microsoft.AspNetCore.Authorization",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Logging will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "/home/anujdave/Documents/LoanManagementService/src/LMS.Api/LMS.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/anujdave/Documents/LoanManagementService/src/LMS.Api/LMS.Api.csproj",
+      "libraryId": "Microsoft.Extensions.Logging",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Wallet.Service</id>
+    <version>1.0.0</version>
+    <authors>Wallet.Service</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="04c5bbc30e3b8fc9e72b749b7aeced7506acd2bc" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Wallet.Abstraction" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Wallet.Client" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Wallet.Persistence" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="BCrypt.Net-Next" version="4.1.0" exclude="Build,Analyzers" />
+        <dependency id="Plaid.Net" version="1.2.5" exclude="Build,Analyzers" />
+        <dependency id="System.IdentityModel.Tokens.Jwt" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/tanishkapatidar/Documents/Wallet/src/Wallet.Service/bin/Release/net8.0/Wallet.Service.dll" target="lib/net8.0/Wallet.Service.dll" />
+  </files>
+</package>

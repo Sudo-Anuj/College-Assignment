@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Wallet.Client</id>
+    <version>1.0.2</version>
+    <authors>Wallet.Client</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="04c5bbc30e3b8fc9e72b749b7aeced7506acd2bc" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Wallet.Abstraction" version="1.0.2" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Http.Abstractions" version="2.3.9" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Http" version="10.0.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/tanishkapatidar/Documents/Wallet/src/Wallet.Client/bin/Debug/net8.0/Wallet.Client.dll" target="lib/net8.0/Wallet.Client.dll" />
+  </files>
+</package>

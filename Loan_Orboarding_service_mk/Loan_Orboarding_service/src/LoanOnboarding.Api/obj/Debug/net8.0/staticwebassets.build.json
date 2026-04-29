@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "vvU/nqZjvtgkBCeeuYGdXaR0SupmoVZm45xT7dPwgXI=",
+  "Source": "LoanOnboarding.Api",
+  "BasePath": "_content/LoanOnboarding.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

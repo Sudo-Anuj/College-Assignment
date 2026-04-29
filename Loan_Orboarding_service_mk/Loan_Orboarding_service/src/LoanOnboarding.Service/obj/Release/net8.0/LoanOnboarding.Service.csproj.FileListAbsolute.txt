@@ -1,0 +1,15 @@
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Service.deps.json
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Service.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Service.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Abstraction.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/bin/Release/net8.0/LoanOnboarding.Abstraction.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.csproj.AssemblyReference.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.GeneratedMSBuildEditorConfig.editorconfig
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.AssemblyInfoInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.AssemblyInfo.cs
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.csproj.CoreCompileInputs.cache
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnbo.5A5547C3.Up2Date
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/refint/LoanOnboarding.Service.dll
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/LoanOnboarding.Service.pdb
+/home/snehakashyap/Documents/Loan_Orboarding_service/src/LoanOnboarding.Service/obj/Release/net8.0/ref/LoanOnboarding.Service.dll

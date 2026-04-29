@@ -1,0 +1,15 @@
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Debug/net8.0/Wallet.Persistence.deps.json
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Debug/net8.0/Wallet.Persistence.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Debug/net8.0/Wallet.Persistence.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Debug/net8.0/Wallet.Abstraction.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/bin/Debug/net8.0/Wallet.Abstraction.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.csproj.AssemblyReference.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.AssemblyInfoInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.AssemblyInfo.cs
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.csproj.CoreCompileInputs.cache
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.csproj.CopyComplete
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/refint/Wallet.Persistence.dll
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/Wallet.Persistence.pdb
+/home/tanishkapatidar/Documents/Wallet/src/Wallet.Persistence/obj/Debug/net8.0/ref/Wallet.Persistence.dll
